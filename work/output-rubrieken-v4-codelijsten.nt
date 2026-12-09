@@ -1,0 +1,269 @@
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> <http://www.w3.org/2004/02/skos/core#prefLabel> "concordantietypes"@nl .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> <http://www.w3.org/2004/02/skos/core#definition> "Codelijst van concordantietypes"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/audit/40> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/jaarverslag/42> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/audit/41> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/jaarverslag/43> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/concordantietype/4> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/concordantietype/5> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/concordantietype/3> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/concordantietype/1> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/concordantietype/2> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/concordantietype/6> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/18> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/39> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/36> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/35> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/45> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/31> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/22> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/32> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/21> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/44> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/19> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/audit/40> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/50> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/27> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/47> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/audit/41> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/23> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/33> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/28> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/46> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/38> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/20> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/mbs/53> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/24> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/37> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/jaarverslag/43> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/26> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/mbs/54> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/29> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/25> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/jaarverslag/42> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/52> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/34> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/30> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/51> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/25> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor de afdeling van de Vlaamse Milieumaatschappij, bevoegd voor het lozen van afvalwater en de emissie van afvalgassen in de atmosfeer  advies verstrekt."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/jaarverslag/43> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor de exploitant op grond van de Verordening nr. 166/2005 van het Europees Parlement en de Raad van 18 januari 2006 jaarlijks moet rapporteren op basis van metingen, berekeningen of ramingen voor de stoffen, vermeld in de verordening"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/jaarverslag/42> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor overeenkomstig titel II van het VLAREM een milieujaarverslag moet worden ingediend."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/21> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting van klasse 2 waarvoor de in artikel 20, § 1 van titel I van het VLAREM bedoelde overheidsorganen advies verstrekken."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/24> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor de Vlaamse Landmaatschappij advies verstrekt."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/20> <http://www.w3.org/2004/02/skos/core#definition> "klasse 3"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/27> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor een tijdelijke vergunning kan worden verkregen."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/28> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor de de afdeling van de Vlaamse Milieumaatschappij, bevoegd voor grondwater advies verstrekt."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/37> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor overeenkomstig titel II van het VLAREM een milieucöordinator van het eerste niveau dient aangesteld."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/32> <http://www.w3.org/2004/02/skos/core#definition> "heeft betrekking op de emissies van methaan (CH4);"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/18> <http://www.w3.org/2004/02/skos/core#definition> "klasse 1"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/23> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor de Afdeling Toezicht Volksgezondheid van het Vlaams Agentschap Zorg en Gezondheid advies verstrekt."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/30> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting die een GPBV-installatie betreft zoals gedefinieerd door sub 16° van artikel 1 van titel I van het VLAREM en die als dusdanig tevens onder de toepassing valt van de bepalingen van de titels I en II van het VLAREM inzake geïntegreerde preve"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/31> <http://www.w3.org/2004/02/skos/core#definition> "heeft betrekking op de emissies van koolstofdioxide (CO2);"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/35> <http://www.w3.org/2004/02/skos/core#definition> "heeft betrekking op de emissies van perfluorkoolstoffen (PFK?s);"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/33> <http://www.w3.org/2004/02/skos/core#definition> "heeft betrekking op de emissies van distikstofoxide (N2O);"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/36> <http://www.w3.org/2004/02/skos/core#definition> "heeft betrekking op de emissies van zwavelhexafluoride (SF6)."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/audit/41> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor overeenkomstig titel II van het VLAREM door de vergunningverlenende overheid een periodieke milieuaudit kan worden opgelegd."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/22> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor het Vlaams Energieagentschap advies verstrekt."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/38> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor overeenkomstig titel II van het VLAREM een milieucöordinator van het tweede niveau dient aangesteld."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/19> <http://www.w3.org/2004/02/skos/core#definition> "klasse 2"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/mbs/53> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting of activiteit waarvoor de exploitant conform artikel 3.3.2 van het decreet van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid verplicht is om een milieubeheersysteem toe te passen dat gecontroleerd is door een externe auditor"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/34> <http://www.w3.org/2004/02/skos/core#definition> "heeft betrekking op de emissies van fluorkoolwaterstoffen (HFK?s);"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/29> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor Afdeling Land en Bodembescherming, Ondergrond, Natuurlijke Rijkdommen van het Departement Leefmilieu, Natuur en Energie advies verstrekt"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/audit/40> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor overeenkomstig titel II van het VLAREM door de vergunningverlenende overheid een eenmalige milieuaudit kan worden opgelegd."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/39> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor overeenkomstig titel II van het VLAREM vrijstelling is verleend van de verplichting tot aanstelling van een milieucoöordinator."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/26> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting waarvoor de Openbare Vlaamse Afvalstoffenmaatschappij  advies verstrekt."@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/mbs/54> <http://www.w3.org/2004/02/skos/core#definition> "Inrichting of activiteit waarvoor de exploitant conform artikel 3.3.2 van het decreet van het decreet van 5 april 1995 houdende algemene bepalingen inzake milieubeleid verplicht is om een milieubeheersysteem toe te passen"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/38> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/coordinator> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/jaarverslag/43> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/jaarverslag> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/18> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/klasse> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/36> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/21> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/jaarverslag/42> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/jaarverslag> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/mbs/54> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/mbs> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/20> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/klasse> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/audit/41> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/audit> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/34> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/23> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/50> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/25> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/35> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/39> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/coordinator> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/44> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/28> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/33> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/audit/40> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/audit> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/19> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/klasse> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/27> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/51> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/37> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/coordinator> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/46> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/31> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/32> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/47> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/26> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/45> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/52> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/mbs/53> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/mbs> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/24> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/29> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/30> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/22> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/jaarverslag/42> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/jaarverslag> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/30> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/25> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/22> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/36> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/38> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/coordinator> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/35> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/24> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/45> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/46> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/39> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/coordinator> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/jaarverslag/43> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/jaarverslag> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/34> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/19> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/klasse> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/23> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/audit/41> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/audit> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/29> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/mbs/53> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/mbs> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/mbs/54> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/mbs> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/18> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/klasse> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/audit/40> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/audit> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/44> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/37> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/coordinator> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/33> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/27> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/28> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/50> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/20> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/klasse> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/51> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/47> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/21> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/31> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/26> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/32> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/52> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/jaarverslag> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/audit> <http://www.w3.org/2002/07/owl#deprecated> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/klasse> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/coordinator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/audit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/jaarverslag> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/mbs> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#ConceptScheme> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/1> <http://www.w3.org/2004/02/skos/core#prefLabel> "samenvoeging"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/5> <http://www.w3.org/2004/02/skos/core#prefLabel> "nieuwe rubriek"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/6> <http://www.w3.org/2004/02/skos/core#prefLabel> "geen inhoudelijke wijziging"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/3> <http://www.w3.org/2004/02/skos/core#prefLabel> "inhoudelijke wijziging"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/4> <http://www.w3.org/2004/02/skos/core#prefLabel> "stopzetting"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/2> <http://www.w3.org/2004/02/skos/core#prefLabel> "splitsing"@nl .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/52> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/coordinator> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/37> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/jaarverslag> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/jaarverslag/43> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/22> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/44> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/26> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/klasse> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/20> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/29> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/46> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/34> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/27> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/audit> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/audit/40> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/audit> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/audit/41> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/coordinator> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/39> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/23> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/klasse> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/19> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/32> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/45> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/24> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/25> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/36> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/klasse> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/18> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/47> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/mbs> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/mbs/53> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/21> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/51> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/coordinator> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/38> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/jaarverslag> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/jaarverslag/42> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/35> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/28> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/mbs> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/mbs/54> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/50> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/33> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/31> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#hasTopConcept> <https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/30> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/1> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/5> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/2> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/4> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/3> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/6> <http://www.w3.org/2004/02/skos/core#topConceptOf> <https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#definition> "Codelijst met mogelijke waarden voor de kolom Opmerkingen"@nl .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/audit> <http://www.w3.org/2004/02/skos/core#definition> "Codelijst met mogelijke waarden voor de kolom Audit"@nl .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/klasse> <http://www.w3.org/2004/02/skos/core#definition> "Codelijst met mogelijke waarden voor de kolom Klasse"@nl .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/mbs> <http://www.w3.org/2004/02/skos/core#definition> "Codelijst met mogelijke waarden voor de kolom MBS"@nl .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/jaarverslag> <http://www.w3.org/2004/02/skos/core#definition> "Codelijst met mogelijke waarden voor de kolom Jaarverslag"@nl .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/coordinator> <http://www.w3.org/2004/02/skos/core#definition> "Codelijst met mogelijke waarden voor de kolom Coördinator"@nl .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> <http://www.w3.org/2004/02/skos/core#definition> "Codelijst met mogelijke waarden voor de kolom Vlarebo"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/5> <http://www.w3.org/2004/02/skos/core#definition> "nieuwe rubriek"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/6> <http://www.w3.org/2004/02/skos/core#definition> "geen inhoudelijke wijziging"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/1> <http://www.w3.org/2004/02/skos/core#definition> "samenvoeging"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/3> <http://www.w3.org/2004/02/skos/core#definition> "inhoudelijke wijziging"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/4> <http://www.w3.org/2004/02/skos/core#definition> "stopzetting"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/2> <http://www.w3.org/2004/02/skos/core#definition> "splitsing"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/1> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/6> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/4> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/3> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/5> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> .
+<https://data.omgeving.vlaanderen.be/id/concept/concordantietype/2> <http://www.w3.org/2004/02/skos/core#inScheme> <https://data.omgeving.vlaanderen.be/id/conceptscheme/concordantietype> .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/opmerkingen> <http://www.w3.org/2004/02/skos/core#prefLabel> "Opmerkingen"@nl .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/audit> <http://www.w3.org/2004/02/skos/core#prefLabel> "Audit"@nl .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/klasse> <http://www.w3.org/2004/02/skos/core#prefLabel> "Klasse"@nl .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/jaarverslag> <http://www.w3.org/2004/02/skos/core#prefLabel> "Jaarverslag"@nl .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/mbs> <http://www.w3.org/2004/02/skos/core#prefLabel> "MBS"@nl .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/vlarebo> <http://www.w3.org/2004/02/skos/core#prefLabel> "Vlarebo"@nl .
+<https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken/coordinator> <http://www.w3.org/2004/02/skos/core#prefLabel> "Coördinator"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/26> <http://www.w3.org/2004/02/skos/core#prefLabel> "O"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/52> <http://www.w3.org/2004/02/skos/core#prefLabel> "B*"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/45> <http://www.w3.org/2004/02/skos/core#prefLabel> "A"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/34> <http://www.w3.org/2004/02/skos/core#prefLabel> "Yf"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/24> <http://www.w3.org/2004/02/skos/core#prefLabel> "L"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/20> <http://www.w3.org/2004/02/skos/core#prefLabel> "3"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/35> <http://www.w3.org/2004/02/skos/core#prefLabel> "Yp"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/51> <http://www.w3.org/2004/02/skos/core#prefLabel> "A*"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/23> <http://www.w3.org/2004/02/skos/core#prefLabel> "G"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/29> <http://www.w3.org/2004/02/skos/core#prefLabel> "N"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/27> <http://www.w3.org/2004/02/skos/core#prefLabel> "T"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/mbs/53> <http://www.w3.org/2004/02/skos/core#prefLabel> "M1"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/31> <http://www.w3.org/2004/02/skos/core#prefLabel> "Yk"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/39> <http://www.w3.org/2004/02/skos/core#prefLabel> "N"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/audit/41> <http://www.w3.org/2004/02/skos/core#prefLabel> "P"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/jaarverslag/43> <http://www.w3.org/2004/02/skos/core#prefLabel> "R"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/audit/40> <http://www.w3.org/2004/02/skos/core#prefLabel> "E"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/36> <http://www.w3.org/2004/02/skos/core#prefLabel> "Yz"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/38> <http://www.w3.org/2004/02/skos/core#prefLabel> "B"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/47> <http://www.w3.org/2004/02/skos/core#prefLabel> "C"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/44> <http://www.w3.org/2004/02/skos/core#prefLabel> "O"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/jaarverslag/42> <http://www.w3.org/2004/02/skos/core#prefLabel> "J"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/coordinator/37> <http://www.w3.org/2004/02/skos/core#prefLabel> "A"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/46> <http://www.w3.org/2004/02/skos/core#prefLabel> "B"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/mbs/54> <http://www.w3.org/2004/02/skos/core#prefLabel> "M2"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/28> <http://www.w3.org/2004/02/skos/core#prefLabel> "W"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/21> <http://www.w3.org/2004/02/skos/core#prefLabel> "A"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/33> <http://www.w3.org/2004/02/skos/core#prefLabel> "Yd"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/30> <http://www.w3.org/2004/02/skos/core#prefLabel> "X"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/vlarebo/50> <http://www.w3.org/2004/02/skos/core#prefLabel> "S"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/19> <http://www.w3.org/2004/02/skos/core#prefLabel> "2"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/32> <http://www.w3.org/2004/02/skos/core#prefLabel> "Ym"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/klasse/18> <http://www.w3.org/2004/02/skos/core#prefLabel> "1"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/25> <http://www.w3.org/2004/02/skos/core#prefLabel> "M"@nl .
+<https://data.omgeving.vlaanderen.be/id/concept/vlaremrubrieken/opmerkingen/22> <http://www.w3.org/2004/02/skos/core#prefLabel> "E"@nl .
