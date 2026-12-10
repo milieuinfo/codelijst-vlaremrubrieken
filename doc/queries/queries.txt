@@ -1,0 +1,164 @@
+arq commando
+arq --data work/vlaremrubrieken.ttl --query scripts/eenheden.rq --results=CSV > work/vlaremrubrieken_eenheden.csv
+
+##
+## Select rubrieken al hun versies (i.e excel) geordend op recent rubrieknummer
+##
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX pav: <http://purl.org/pav/>
+PREFIX vlarem: <https://data.omgeving.vlaanderen.be/ns/vlaremrubrieken#>
+PREFIX schema: <https://schema.org/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+
+select ?version ?c ?parent ?rubrieknummer ?validFrom ?validTo ?title ?deprecated
+where {
+  ?c a skos:Concept.
+  ?c skos:inScheme <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken>.
+  ?c pav:hasVersion ?latest.
+  FILTER NOT EXISTS {?other pav:previousVersion ?latest}.
+  ?latest skos:notation ?ordernr.
+  OPTIONAL {?c skos:broader ?parent }.
+  OPTIONAL {?c owl:deprecated ?deprecated}.
+  ?c pav:hasVersion ?version.
+  OPTIONAL {?version schema:startDate ?validFrom }.
+  OPTIONAL {?version schema:endDate ?validTo }.
+  OPTIONAL {?version skos:notation ?rubrieknummer }.
+  OPTIONAL {?version dct:title ?title }.
+}
+ORDER BY ?ordernr ?c ?validFrom
+limit 100
+
+
+#
+# Selecteer alle gewijzigde en nieuwe rubriek versies voor een bepaalde vankrachtdatum
+#
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX pav: <http://purl.org/pav/>
+PREFIX vlarem: <https://data.omgeving.vlaanderen.be/ns/vlaremrubrieken#>
+PREFIX schema: <https://schema.org/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+select ?ordernr ?c ?versie ?vorigeversie ?parent ?rubrieknummer ?validFrom ?validTo ?type ?deprecated ?title
+where {
+	VALUES ?vankrachtdatum {"2027-09-26"^^xsd:date}.
+    BIND (xsd:date(?vankrachtdatum -1) as ?enddate)
+    ?c a skos:Concept .
+    ?c skos:inScheme <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken> .
+    ?c skos:notation ?ordernr .
+    OPTIONAL {?c skos:broader ?parent } .
+    OPTIONAL {?c owl:deprecated ?deprecated} .
+    ?c pav:hasVersion ?versie .
+    ?versie skos:notation ?rubrieknr .
+    ?versie schema:startDate ?validFrom .
+    OPTIONAL {?versie schema:endDate ?validTo } .
+    OPTIONAL {?versie dct:title ?title }.
+    OPTIONAL {?versie pav:previousVersion ?vorigeversie }.
+    OPTIONAL {?volgende pav:previousVersion ?versie }.
+    BIND (IF(?validFrom = ?vankrachtdatum && !BOUND(?vorigeversie), "nieuwe rubriek", IF(?validTo = ?enddate, IF(BOUND(?volgende),"wijziging", "deprecation"),"")) as ?type).
+    FILTER (?validFrom = ?vankrachtdatum || ?validTo = ?enddate)
+}
+ORDER BY ?ordernr ?c ?validFrom
+
+
+#
+# Selecteer alle gewijzigde en nieuwe rubriek versies voor een bepaalde vankrachtdatum, met hun hoeveelheden
+#
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX pav: <http://purl.org/pav/>
+PREFIX vlarem: <https://data.omgeving.vlaanderen.be/ns/vlaremrubrieken#>
+PREFIX schema: <https://schema.org/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX qudt: <http://qudt.org/schema/qudt/>
+
+select ?ordernr ?c ?versie ?vorigeversie ?parent ?rubrieknr ?validFrom ?validTo ?type ?deprecated ?minOperator ?minWaarde ?minEenheid ?maxOperator ?maxWaarde ?maxEenheid ?title
+where {
+	VALUES ?vankrachtdatum {"2026-11-03"^^xsd:date}.
+    BIND (xsd:date(?vankrachtdatum -1) as ?enddate)
+    ?c a skos:Concept .
+    ?c skos:inScheme <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken> .
+    ?c skos:notation ?ordernr .
+    OPTIONAL {?c skos:broader ?parent } .
+    OPTIONAL {?c owl:deprecated ?deprecated} .
+    ?c pav:hasVersion ?versie .
+    ?versie skos:notation ?rubrieknr .
+    ?versie schema:startDate ?validFrom .
+    OPTIONAL {?versie schema:endDate ?validTo } .
+    OPTIONAL {?versie dct:title ?title }.
+    OPTIONAL {?versie pav:previousVersion ?vorigeversie }.
+    OPTIONAL {?volgende pav:previousVersion ?versie }.
+    OPTIONAL {
+      ?versie vlarem:heeftIndelingscriterium ?hoeveelheid.
+      OPTIONAL {
+      		?hoeveelheid vlarem:heeftOndergrens ?ondergrens.
+            ?ondergrens vlarem:grensOperator ?minOperator.
+      		?ondergrens qudt:quantityValue ?ovalue.
+      		?ovalue qudt:value ?minWaarde.
+      		?ovalue schema:unitText ?minEenheid}.
+      OPTIONAL {
+      		?hoeveelheid vlarem:heeftBovengrens ?bovengrens.
+            ?bovengrens vlarem:grensOperator ?maxOperator.
+      		?bovengrens qudt:quantityValue ?bvalue.
+      		?bvalue qudt:value ?maxWaarde.
+      		?bvalue schema:unitText ?maxEenheid}.
+    }.
+    BIND (IF(?validFrom = ?vankrachtdatum && !BOUND(?vorigeversie), "nieuwe rubriek", IF(?validTo = ?enddate, IF(BOUND(?volgende),"wijziging", "deprecation"),"")) as ?type).
+    FILTER (?validFrom = ?vankrachtdatum || ?validTo = ?enddate)
+}
+ORDER BY ?ordernr ?c ?validFrom
+
+
+
+#
+# Selecteer alle gewijzigde en nieuwe rubriek versies voor een bepaalde vankrachtdatum, met hun hoeveelheden volgens ander model
+#
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX pav: <http://purl.org/pav/>
+PREFIX vlarem: <https://data.omgeving.vlaanderen.be/ns/vlaremrubrieken#>
+PREFIX schema: <https://schema.org/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX qudt: <http://qudt.org/schema/qudt/>
+
+select ?ordernr ?c ?versie ?vorigeversie ?parent ?rubrieknr ?validFrom ?validTo ?type ?deprecated ?minOperator ?minWaarde ?minEenheid ?maxOperator ?maxWaarde ?maxEenheid ?title
+where {
+	VALUES ?vankrachtdatum {"2026-11-03"^^xsd:date}.
+    BIND (xsd:date(?vankrachtdatum -1) as ?enddate)
+    ?c a skos:Concept .
+    ?c skos:inScheme <https://data.omgeving.vlaanderen.be/id/conceptscheme/vlaremrubrieken> .
+    ?c skos:notation ?ordernr .
+    OPTIONAL {?c skos:broader ?parent } .
+    OPTIONAL {?c owl:deprecated ?deprecated} .
+    ?c pav:hasVersion ?versie .
+    ?versie skos:notation ?rubrieknr .
+    ?versie schema:startDate ?validFrom .
+    OPTIONAL {?versie schema:endDate ?validTo } .
+    OPTIONAL {?versie dct:title ?title }.
+    OPTIONAL {?versie pav:previousVersion ?vorigeversie }.
+    OPTIONAL {?volgende pav:previousVersion ?versie }.
+    OPTIONAL {
+      ?versie vlarem:heeftIndelingscriterium ?hoeveelheid.
+      ?hoeveelheid qudt:quantityValue ?value.
+      OPTIONAL {?value vlarem:minInclusive ?geWaarde}.
+      OPTIONAL {?value vlarem:minExclusive ?gtWaarde}.
+      OPTIONAL {?value vlarem:maxInclusive ?leWaarde}.
+      OPTIONAL {?value vlarem:maxExlusive ?ltWaarde}.
+      BIND (IF(BOUND(?geWaarde), "GE", IF(BOUND(?gtWaarde),"GT","")) as ?minOperator).
+      BIND (IF(BOUND(?geWaarde), ?geWaarde, IF(BOUND(?gtWaarde),?gtWaarde,"")) as ?minWaarde).
+      BIND (IF(BOUND(?leWaarde), "LE", IF(BOUND(?ltWaarde),?gtWaarde,"LT")) as ?maxOperator).
+      BIND (IF(BOUND(?leWaarde), ?leWaarde, IF(BOUND(?ltWaarde),?ltWaarde,"")) as ?maxWaarde).
+      ?value schema:unitText ?eenheid
+    }.
+    BIND (IF(?validFrom = ?vankrachtdatum && !BOUND(?vorigeversie), "nieuwe rubriek", IF(?validTo = ?enddate, IF(BOUND(?volgende),"wijziging", "deprecation"),"")) as ?type).
+    FILTER (?validFrom = ?vankrachtdatum || ?validTo = ?enddate)
+}
+ORDER BY ?ordernr ?c ?validFrom
